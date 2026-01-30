@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html{
+            border-radius: 20px;
+            margin: 0;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color:#f1f3f6;
+            color: #333;
+        }
+        header{
+        background: -moz-linear-gradient(135deg,#007bff,#0056b3);
+        color: white;
+        text-align: center;
+        padding: 50px;
+        }
+        
+       
+        h2{
+            color: white;
+            background-color: blue;
+            border: 50px;
+             border-radius: 15px;
+             width: 600px;
+        }
+        .container{
+            margin: 20px;
+        }
+        .contact-form{
+            width: 60px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0, 0.1);
+        }
+        label{
+            font-size: 16px;
+            margin-bottom: 5px;
+            display: block;
+            color: blue;
+        }
+        input, textarea{
+            width: 600%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid black;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        button{
+            padding: 10px 20px;
+            background-color: blue;
+            color:aliceblue;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 10px;
+
+        }
+        button:hover{
+            background-color: black;
+            filter: blur(1px);
+        }
+        .contact-icons a{
+            margin-right: 20px;
+            font-size: 24px;
+            text-decoration: none;
+
+        }
+        .contact-icons{
+            margin-top: 20px;
+        }
+        .contact-icons a:hover{
+            background-color: black;
+            filter: blur(1px);
+        }
+        .home a{
+            margin-right: 20px;
+            font-size: 24px;
+            text-decoration: none;
+            color: blue;
+
+        }
+       .home a:hover{
+        background-color: white;
+            filter: blur(1px);
+       }
+
+    </style>
+</head>
+<body>
+    <div class="home"><a href="index.html">Home</a></div>
+    <div class="container">
+    <div class="contact-form">
+    <h2>Formlaire de contact</h2>
+    <form action="mailto:asow76418@gmail.com" method="post" enctype="text/plain">
+    <label for="nom"></label><INput type="text" id="nom" placeholder="Entrer nom et Prenom"required>
+        <label for="adress"></label> <input type="text" name="" id="adress" placeholder="Adress" required>
+        <label for="phone"></label><input type="tel" id="phone" placeholder="Numero de telephone" required>
+        <label for="objet"></label><input type="text" id="objet" placeholder="Entrer lobjet de votre message" required>
+        <label for="message"></label><input type="text" id="message" placeholder="votre Message" required>
+        <button type="submit">Envoyer</button><br><br>
+        <button type="reset">Réinitialiser</button></form></div>
+        <div class="contact-info">
+        <h2>Mes coordonnées</h2>
+        <p><strong>Prenom et Nom</strong>: Abdoulaye Sow</p>
+        <p><strong>Adresse</strong>: Bantounka 1</p>
+        <p><strong>Tel</strong>:+224-621-569-346 </p>
+        <div class="contact-icons">
+        <h2>Me suivre</h2>
+        <a href="https://WWW.Facebook.com">Facebook</a>
+        <a href="https://WWW.Youtube.com">Youtube</a>
+        </div></div></div>
+</body>
+<footer style="background-color: blue;">
+
+    <p style="background-color:blue; color: aliceblue; width: 80px;: 15px;px; float: left;"> 08/01/2025</p>
+       <p style="float: right; background-color:blue; color: aliceblue;"> Abdoulaye Sow </p>
+   
+   
+   </footer>
+</html>
